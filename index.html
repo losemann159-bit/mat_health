@@ -975,8 +975,6 @@ function exerciseItem(exercise, previous, strengthBlock, compactTotals=false) {
     if (!uniform) {
       if (hasLoads) {
         sets.forEach((n,i)=>line.append(element('span','',fmt(loads[i])+' kg × '+quantity(n)+(i<sets.length-1?' ·':''))));
-      } else {
-        line.append(element('span','',sets.map(quantity).join(' + ')+' '+unit));
       }
     }
     if (uniform && hasLoads) line.append(element('span','set-note',loads.map(fmt).join(' / ')+' kg'));
@@ -2157,7 +2155,7 @@ function renderWeight(){
       const row=element('li'),date=element('time','',formatDate(entry.date,{day:'numeric',month:'short',year:'numeric'}));
       date.dateTime=entry.date;row.append(date);
       if(entry.weight_note)row.append(element('small','',entry.weight_note));
-      row.append(element('strong','',weightNumber(entry.weight_kg)+' kg'));rows.append(row);
+      row.append(element('strong','',entry.weight_kg.toLocaleString('en-GB',{minimumFractionDigits:1,maximumFractionDigits:1})+' kg'));rows.append(row);
     }
   }else rows.append(element('li','key','No weigh-ins recorded yet.'));
   drawWeightTrend(entries);

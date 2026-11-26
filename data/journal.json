@@ -1020,6 +1020,342 @@
       ],
       "notes": "Final exercise record in the Fitness log:\nFull-body Planks | 4 × 30 sec\nPush-ups | 2 × 10\nStanding Barbell Push Press | 10 × 20 kg, 2 × 10 at 30 kg\nSled Push | 20 m at 128 kg, 60 m at 153 kg\n\nMat's completion message:\nfinished. 64 minutes \nmax 154\naverage 110\n\nRecovery clarification:\nthis was a recovery very long warm up and post\n\nFinal calorie report:\n630 calories",
       "highlight": "Recovery session with a long warm-up and cooldown: 2 minutes of planks, 20 push-ups, 30 barbell push presses and 80 m of sled pushes. Separate warm-up, cooldown and sled durations were not reported."
+    },
+    {
+      "id": "fitness-2826ab7f-8a4f-472e-a031-c966d5ca206e",
+      "date": "2026-11-23",
+      "source": "Mat's completed Monday gym session in Checker - Fitness Workouts. The original sled report and extra 20 m were checked in the conversation; the latest five-round circuit correction and final duration/calorie correction supersede earlier values.",
+      "source_message_id": "2826ab7f-8a4f-472e-a031-c966d5ca206e",
+      "circuit_correction_message_id": "59c62316-4eb3-4049-ad6f-626be446ce1c",
+      "measurement_correction_message_id": "72a30312-dbfc-409b-8cc9-464deb30b25b",
+      "title": "Sled pushes and conditioning circuit",
+      "minutes": 83,
+      "total_kcal": 1019,
+      "average_hr": 145,
+      "peak_hr": 159,
+      "rating": 9.5,
+      "rating_source": "Final Fitness log assessment after completion, retained in the corrected 83-minute/1,019-calorie summary. Chat assessment, not a self-reported effort score.",
+      "muscles": [
+        "quads",
+        "glutes",
+        "hamstrings",
+        "core",
+        "shoulders",
+        "back",
+        "chest",
+        "triceps"
+      ],
+      "incomplete": false,
+      "exercises": [
+        {
+          "name": "Sled Push",
+          "detail": "20m sled push 53+75\n20m sled push 53+100\n20m sled push 53+125\n20m sled push 53+150\n\n+20m on the last one",
+          "sets": [
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "unit": "m",
+          "loads_kg": [
+            128,
+            153,
+            178,
+            203,
+            203
+          ],
+          "equipment": "Sled",
+          "muscles": [
+            "quads",
+            "glutes"
+          ],
+          "assisting_muscles": [
+            "core",
+            "shoulders"
+          ],
+          "measurement_note": "Each push is 20 m. Loads are totals from the reported 53 kg base plus 75, 100, 125, 150 and 150 kg respectively. The additional last push is at 203 kg. Total 100 m; no duration reported for this block.",
+          "block": {
+            "name": "Cardio",
+            "detail": "20m sled push 53+75\n20m sled push 53+100\n20m sled push 53+125\n20m sled push 53+150\n\n+20m on the last one"
+          }
+        },
+        {
+          "name": "Burpees",
+          "detail": "8x burpee\n8x burpee\n6x burpee\n4x burpee\n2x burpee",
+          "sets": [
+            8,
+            8,
+            6,
+            4,
+            2
+          ],
+          "unit": "reps",
+          "equipment": "Bodyweight",
+          "muscles": [
+            "quads",
+            "glutes",
+            "chest",
+            "triceps"
+          ],
+          "assisting_muscles": [
+            "core",
+            "shoulders"
+          ],
+          "block": {
+            "name": "Cardio circuit",
+            "detail": "8x burpee\n10m farmer carry 24/hand\n16x dumbbell snatch 8/hand\n10m farmer carry 24/hand\n\n8x burpee\n10m farmer carry 24/hand\n16x dumbbell snatch 8/hand\n10m farmer carry 24/hand\n\n6x burpee\n30m farmer carry 24/hand\n16x dumbbell snatch 8/hand\n30m farmer carry 24/hand\n\n4x burpee\n30m farmer carry 24/hand\n12x dumbbell snatch 8/hand\n30m farmer carry 24/hand\n\n2x burpee\n10m farmer carry 24/hand\n10x dumbbell snatch 8/hand\n10m farmer carry 24/hand",
+            "rounds": 5
+          },
+          "measurement_note": "First exercise in each of the five corrected rounds. Total 28 burpees; circuit duration not reported."
+        },
+        {
+          "name": "Farmer Carries",
+          "detail": "10m farmer carry 24/hand\n10m farmer carry 24/hand\n\n10m farmer carry 24/hand\n10m farmer carry 24/hand\n\n30m farmer carry 24/hand\n30m farmer carry 24/hand\n\n30m farmer carry 24/hand\n30m farmer carry 24/hand\n\n10m farmer carry 24/hand\n10m farmer carry 24/hand",
+          "sets": [
+            10,
+            10,
+            10,
+            10,
+            30,
+            30,
+            30,
+            30,
+            10,
+            10
+          ],
+          "unit": "m",
+          "load": "24 kg per hand",
+          "equipment": "Handheld weights",
+          "muscles": [
+            "core",
+            "back"
+          ],
+          "assisting_muscles": [
+            "shoulders",
+            "quads",
+            "glutes"
+          ],
+          "measurement_note": "Two carries per circuit round, before and after snatches. One numeric distance per reported carry; round totals are 20, 20, 60, 60 and 20 m, for 180 m. Each hand carries 24 kg (48 kg combined). Final correction replaces the earlier 220 m total."
+        },
+        {
+          "name": "Dumbbell Snatches",
+          "detail": "16x dumbbell snatch 8/hand\n16x dumbbell snatch 8/hand\n16x dumbbell snatch 8/hand\n12x dumbbell snatch 8/hand\n10x dumbbell snatch 8/hand",
+          "sets": [
+            16,
+            16,
+            16,
+            12,
+            10
+          ],
+          "unit": "reps",
+          "load": "8 kg per hand",
+          "equipment": "Dumbbell",
+          "muscles": [
+            "shoulders",
+            "glutes",
+            "hamstrings"
+          ],
+          "assisting_muscles": [
+            "core",
+            "back"
+          ],
+          "measurement_note": "Reported rep counts total 70, matching the final Fitness log summary. Preserve the reported 8/hand load wording; no doubling of repetitions or unreported left/right split."
+        }
+      ],
+      "total_reps": 98,
+      "loaded_distance_m": 280,
+      "notes": "Original sled report and addition:\n20m sled push 53+75\n20m sled push 53+100\n20m sled push 53+125\n20m sled push 53+150\n\n+20m on the last one\n\nFinal corrected circuit:\n8x burpee\n10m farmer carry 24/hand\n16x dumbbell snatch 8/hand\n10m farmer carry 24/hand\n\n8x burpee\n10m farmer carry 24/hand\n16x dumbbell snatch 8/hand\n10m farmer carry 24/hand\n\n6x burpee\n30m farmer carry 24/hand\n16x dumbbell snatch 8/hand\n30m farmer carry 24/hand\n\n4x burpee\n30m farmer carry 24/hand\n12x dumbbell snatch 8/hand\n30m farmer carry 24/hand\n\n2x burpee\n10m farmer carry 24/hand\n10x dumbbell snatch 8/hand\n10m farmer carry 24/hand\n\nInitial completion message:\n810 cal\n60 min\n145 avg heart\n159 peak\n\nFinal correction:\nactually\n83 min\n1019 cal\n\nUse 83 minutes and 1,019 Apple Watch kcal. Heart rates remain 145 average and 159 peak. No separate block duration or cardio minutes were reported. The corrected circuit replaces the earlier prisoner squats/push-ups and the superseded 220 m carry total.",
+      "highlight": "100 m sled push, including two 20 m pushes at 203 kg; 180 m farmer carries at 24 kg per hand; 28 burpees; 70 dumbbell snatches at the reported 8 kg per hand."
+    },
+    {
+      "id": "fitness-18fd0c72-eece-47cf-9725-f4fccfadfbd8",
+      "date": "2026-11-25",
+      "source": "Mat's completed Wednesday gym session in Checker - Fitness Workouts. Each exercise was checked against the original reports and later corrections in the conversation, then reconciled with the final copyable exercise list and completion measurements.",
+      "source_message_id": "18fd0c72-eece-47cf-9725-f4fccfadfbd8",
+      "exercise_summary_message_id": "a57865ed-2ef1-4726-b452-69dadcfb5186",
+      "final_curl_message_id": "ff6198d5-3a69-4c3d-b4c8-bcea3025de8d",
+      "title": "Box jumps and upper-body strength",
+      "minutes": 75,
+      "total_kcal": 710,
+      "average_hr": 122,
+      "peak_hr": 159,
+      "rating": 9,
+      "rating_source": "9/10 workout rating in the final Fitness log assessment after Mat reported completion; chat assessment, not a self-reported effort score.",
+      "muscles": [
+        "quads",
+        "glutes",
+        "hamstrings",
+        "calves",
+        "chest",
+        "back",
+        "shoulders",
+        "biceps",
+        "triceps",
+        "core"
+      ],
+      "incomplete": false,
+      "exercises": [
+        {
+          "name": "Bodyweight Squats",
+          "detail": "before that i did 20squads bodyweight",
+          "sets": [
+            20
+          ],
+          "unit": "reps",
+          "equipment": "Bodyweight",
+          "muscles": [
+            "quads",
+            "glutes"
+          ],
+          "assisting_muscles": [
+            "core"
+          ],
+          "block": {
+            "name": "Cardio",
+            "detail": "before that i did 20squads bodyweight\n\njump on box and land in squad 6” 5x\njump on box and land in squad 12” 5x\njump on box and land in squad 18” 5x\njump on box and land in squad 24” 5x\n\njump on box and land in squad 24” 10x\nbut this one go down the other side too\n\njump on box and land in squad 24” 10x no going down other side\n\neveryone was squad landing"
+          },
+          "measurement_note": "Reported as 20 bodyweight squats before the box jumps; duration not reported."
+        },
+        {
+          "name": "Box Jumps",
+          "detail": "jump on box and land in squad 6” 5x\njump on box and land in squad 12” 5x\njump on box and land in squad 18” 5x\njump on box and land in squad 24” 5x\n\njump on box and land in squad 24” 10x\nbut this one go down the other side too\n\njump on box and land in squad 24” 10x no going down other side\n\neveryone was squad landing",
+          "sets": [
+            5,
+            5,
+            5,
+            5,
+            10,
+            10
+          ],
+          "unit": "reps",
+          "heights_in": [
+            6,
+            12,
+            18,
+            24,
+            24,
+            24
+          ],
+          "equipment": "Plyometric box",
+          "muscles": [
+            "quads",
+            "glutes",
+            "calves"
+          ],
+          "assisting_muscles": [
+            "hamstrings",
+            "core"
+          ],
+          "landing": "Squat landing on every rep",
+          "opposite_side_descent_sets": [
+            5
+          ],
+          "measurement_note": "Six sets, 40 jumps. Box heights in set order: 6, 12, 18, 24, 24 and 24 inches. All jumps have squat landings. Only set 5 (10 reps at 24 inches) descends the opposite side; set 6 does not. No block duration reported."
+        },
+        {
+          "name": "Barbell Bench Press",
+          "detail": "bench press 10x 20kg\nbench press 5x 40kg\nbench press 5x 50kg\nbench press 5x 60kg\nbench press 3x 60kg\nbench press 10x 50kg",
+          "sets": [
+            10,
+            5,
+            5,
+            5,
+            3,
+            10
+          ],
+          "unit": "reps",
+          "loads_kg": [
+            20,
+            40,
+            50,
+            60,
+            60,
+            50
+          ],
+          "equipment": "Barbell",
+          "muscles": [
+            "chest",
+            "triceps"
+          ],
+          "assisting_muscles": [
+            "shoulders"
+          ],
+          "block": {
+            "name": "Strength & Core",
+            "detail": "bench press 10x 20kg\nbench press 5x 40kg\nbench press 5x 50kg\nbench press 5x 60kg\nbench press 3x 60kg\nbench press 10x 50kg\n\nrow (back) 10x 18kg\nrow 10x 27kg\nrow 10x 47.5kg\n\nrow 10x 47.5\nrow 10x  34\n\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n\n15x arm curl 22.5\n10x arm curl 27kg\n\n15x arm curl 22.5 kg"
+          },
+          "measurement_note": "Use Mat's final six-line correction: final set is 10 reps at 50 kg. Supersedes the intermediate seven-set summary. Total 38 reps and 1,630 kg volume."
+        },
+        {
+          "name": "Back Row",
+          "detail": "row (back) 10x 18kg\nrow 10x 27kg\nrow 10x 47.5kg\n\nrow 10x 47.5\nrow 10x  34",
+          "sets": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "unit": "reps",
+          "loads_kg": [
+            18,
+            27,
+            47.5,
+            47.5,
+            34
+          ],
+          "muscles": [
+            "back"
+          ],
+          "assisting_muscles": [
+            "biceps",
+            "shoulders"
+          ],
+          "measurement_note": "50 reps and 1,740 kg volume. Row equipment and handle configuration were not specified; keep the reported Back Row name rather than assigning a particular machine."
+        },
+        {
+          "name": "Triceps Pushdown",
+          "detail": "15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down",
+          "sets": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "unit": "reps",
+          "load": "15 kg every set",
+          "equipment": "Cable machine with straight bar",
+          "muscles": [
+            "triceps"
+          ],
+          "measurement_note": "The later four-line report supersedes the earlier three-set report. Four sets, 60 reps and 900 kg volume. Mat described standing at a triceps machine and pulling down a bar; the conversation identified a straight-bar cable pushdown."
+        },
+        {
+          "name": "Biceps Curl",
+          "detail": "15x arm curl 22.5\n10x arm curl 27kg\n\n15x arm curl 22.5 kg",
+          "sets": [
+            15,
+            10,
+            15
+          ],
+          "unit": "reps",
+          "loads_kg": [
+            22.5,
+            27,
+            22.5
+          ],
+          "muscles": [
+            "biceps"
+          ],
+          "measurement_note": "Includes Mat's final additional 15 reps at 22.5 kg. Total 40 reps and 945 kg volume. Curl equipment was not specified."
+        }
+      ],
+      "total_reps": 248,
+      "strength_reps": 188,
+      "lifting_volume_kg": 5215,
+      "notes": "Original exercise reports, with later corrections applied:\nbefore that i did 20squads bodyweight\n\njump on box and land in squad 6” 5x\njump on box and land in squad 12” 5x\njump on box and land in squad 18” 5x\njump on box and land in squad 24” 5x\n\njump on box and land in squad 24” 10x\nbut this one go down the other side too\n\njump on box and land in squad 24” 10x no going down other side\n\neveryone was squad landing\n\nFinal bench-press correction:\nbench press 10x 20kg\nbench press 5x 40kg\nbench press 5x 50kg\nbench press 5x 60kg\nbench press 3x 60kg\nbench press 10x 50kg\n\nsummarize like this\n\nrow (back) 10x 18kg\nrow 10x 27kg\nrow 10x 47.5kg\n\nrow 10x 47.5\nrow 10x  34\n\nFinal triceps report:\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n\n15x arm curl 22.5\n10x arm curl 27kg\n\n15x arm curl 22.5 kg\n\nCompletion report:\n75 min\n159 max\n122 average\n710 cal\n\nTotals verified against the final exercise list: 20 bodyweight squats, 40 box jumps, 38 bench-press reps, 50 back-row reps, 60 triceps-pushdown reps and 40 curl reps. Weighted exercise volume is 5,215 kg. The 75 minutes are the whole gym session; no separate cardio or block durations were reported.",
+      "highlight": "40 box jumps up to 24 inches, all with squat landings; 20 bodyweight squats; 188 weighted reps across bench press, back row, triceps pushdown and curls. Total 248 reps and 5,215 kg lifting volume."
     }
   ],
   "attendance": {
@@ -1955,13 +2291,37 @@
       "source": "Mat reported dinner in the tracker chat on 19 November 2026. Portions and estimates are from the supplied meal image.",
       "meal_type": "dinner",
       "name": "Pork tenderloin soup with pickled mustard greens",
-      "portion": "400 g pork tenderloin, 2 preserved plums, homemade soup broth and half a pack of pickled mustard greens.",
-      "kcal": 600,
-      "protein_g": 92,
+      "portion": "300 g pork tenderloin (weighed raw), half a pack of pickled mustard greens and 2 spoonfuls of broth; boiled without oil, flour or starch.",
+      "kcal": 420,
+      "protein_g": 67,
       "estimated": true,
       "use_logged_kcal": true,
-      "estimate_basis": "Revised November 19 food tracker supplied by Mat gives pork tenderloin soup as 600 kcal and 92 g protein, superseding the earlier 700 kcal and 108 g estimate. Ingredient quantities were not restated; the originally reported portion is retained.",
-      "correction_source": "Updated November 19 food tracker image c29f3ea4-bc62-4b53-bc27-e4140e071e92, supplied by Mat in this tracker chat."
+      "estimate_basis": "Latest supplied breakdown totals 415 kcal and 67 g protein: pork 360 kcal/65 g, pickled mustard greens 50 kcal/2 g, broth 5 kcal/0 g. The image gives a rounded food-tracker value of 420 kcal and 67 g protein, used here. Full-meal fat and carbohydrate totals were not supplied; the earlier 10 g fat and 0 g carbohydrates apply to the pork component only.",
+      "correction_source": "Mat supplied image e95c4628-22ae-431c-b09a-79d4973e0d40 on 22 November 2026 as the follow-up correction to his request to fix the tenderloin soup on both days he ate it. Apply the complete pork, mustard greens and broth estimate to the existing 19 November dinner and 22 November lunch, superseding the pork-only 360 kcal/65 g correction.",
+      "fat_g": null,
+      "carbs_g": null,
+      "components": [
+        {
+          "name": "Pork tenderloin",
+          "portion": "300 g weighed raw",
+          "kcal": 360,
+          "protein_g": 65,
+          "fat_g": 10,
+          "carbs_g": 0
+        },
+        {
+          "name": "Pickled mustard greens",
+          "portion": "Half a pack",
+          "kcal": 50,
+          "protein_g": 2
+        },
+        {
+          "name": "Broth",
+          "portion": "2 spoonfuls",
+          "kcal": 5,
+          "protein_g": 0
+        }
+      ]
     },
     {
       "id": "chat-2026-11-19-tofusan-4fe8bf9a39e5",
@@ -2203,6 +2563,446 @@
         }
       ],
       "estimate_basis": "Nutrition estimates supplied in the image: beef 260 kcal and 42 g protein, corn 90 kcal and 3 g, carrot 30 kcal and 1 g, salt and pepper 0 kcal. Total 380 kcal and 46 g protein. Beef quantity is explicitly raw weight."
+    },
+    {
+      "id": "chat-2026-11-22-pork-tenderloin-soup-e3c38a85f13e",
+      "date": "2026-11-22",
+      "source": "Mat reported in the tracker chat on 22 November 2026 that he had Pork tenderloin soup with pickled mustard greens again, giving 600 kcal and 92 g protein. He confirmed the meal category as Lunch.",
+      "name": "Pork tenderloin soup with pickled mustard greens",
+      "meal_type": "lunch",
+      "portion": "300 g pork tenderloin (weighed raw), half a pack of pickled mustard greens and 2 spoonfuls of broth; boiled without oil, flour or starch.",
+      "kcal": 420,
+      "protein_g": 67,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Latest supplied breakdown totals 415 kcal and 67 g protein: pork 360 kcal/65 g, pickled mustard greens 50 kcal/2 g, broth 5 kcal/0 g. The image gives a rounded food-tracker value of 420 kcal and 67 g protein, used here. Full-meal fat and carbohydrate totals were not supplied; the earlier 10 g fat and 0 g carbohydrates apply to the pork component only.",
+      "fat_g": null,
+      "carbs_g": null,
+      "correction_source": "Mat supplied image e95c4628-22ae-431c-b09a-79d4973e0d40 on 22 November 2026 as the follow-up correction to his request to fix the tenderloin soup on both days he ate it. Apply the complete pork, mustard greens and broth estimate to the existing 19 November dinner and 22 November lunch, superseding the pork-only 360 kcal/65 g correction.",
+      "components": [
+        {
+          "name": "Pork tenderloin",
+          "portion": "300 g weighed raw",
+          "kcal": 360,
+          "protein_g": 65,
+          "fat_g": 10,
+          "carbs_g": 0
+        },
+        {
+          "name": "Pickled mustard greens",
+          "portion": "Half a pack",
+          "kcal": 50,
+          "protein_g": 2
+        },
+        {
+          "name": "Broth",
+          "portion": "2 spoonfuls",
+          "kcal": 5,
+          "protein_g": 0
+        }
+      ]
+    },
+    {
+      "id": "chat-2026-11-22-salametti-milani-f147a9183c74",
+      "date": "2026-11-22",
+      "source": "Mat reported Salametti Milani as also eaten on 22 November 2026, repeating the same 155 kcal and 8 g protein serving from the previous snack.",
+      "name": "Salametti Milani",
+      "meal_type": "snack",
+      "portion": "Half a salami (35 g)",
+      "kcal": 155,
+      "protein_g": 8,
+      "fat_g": 13,
+      "carbs_g": 0.5,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Same previously reported Salametti Milani portion: half a salami (35 g), approximately 155 kcal, 8 g protein, 13 g fat and 0.5 g carbohydrates. Mat repeated the calorie and protein values for this serving."
+    },
+    {
+      "id": "chat-2026-11-22-dinner-3f424b10-c9f2-4bc4-9ae9-4de0bdd8a8a0",
+      "date": "2026-11-22",
+      "source": "Mat reported dinner in the tracker chat on 22 November 2026 with image 3f424b10-c9f2-4bc4-9ae9-4de0bdd8a8a0. All food quantities in the image are raw weights; everything was air-fried with no added oil.",
+      "name": "Pork tenderloin with potatoes and carrots",
+      "meal_type": "dinner",
+      "portion": "300 g pork tenderloin, 150 g potatoes and 300 g carrots (all weighed raw); air-fried with no added oil.",
+      "kcal": 600,
+      "protein_g": 71,
+      "carbs_g": 55,
+      "fiber_g": 10,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Pork tenderloin",
+          "portion": "300 g weighed raw",
+          "kcal": 360,
+          "protein_g": 65
+        },
+        {
+          "name": "Potatoes",
+          "portion": "150 g weighed raw",
+          "kcal": 120,
+          "protein_g": 3
+        },
+        {
+          "name": "Carrots",
+          "portion": "300 g weighed raw",
+          "kcal": 120,
+          "protein_g": 3
+        }
+      ],
+      "estimate_basis": "Supplied dinner breakdown: pork tenderloin 360 kcal and 65 g protein, potatoes 120 kcal and 3 g protein, carrots 120 kcal and 3 g protein. Total 600 kcal and 71 g protein. The image also estimates 55 g carbohydrates and 10 g fiber. No added oil."
+    },
+    {
+      "id": "chat-2026-11-22-americano-cc02d8e0d670",
+      "date": "2026-11-22",
+      "name": "Plain Americano",
+      "meal_type": "drinks",
+      "portion": "1 venti, plain, no milk or sweetener",
+      "routine_key": "americano",
+      "kcal": 17.5,
+      "kcal_low": 14,
+      "kcal_high": 21,
+      "estimated": true,
+      "source": "Mat corrected his 22 November 2026 coffee count in the tracker chat: had only 1 coffee.",
+      "estimate_basis": "One coffee using the saved usual plain venti Americano preparation. Half the usual two-coffee estimate: 14-21 kcal, midpoint 17.5 kcal. This dated override replaces the automatic two coffees only on 22 November."
+    },
+    {
+      "id": "chat-2026-11-23-breakfast-75b9b44b-2cda-40dc-9790-ac7cdabf6399",
+      "date": "2026-11-23",
+      "source": "Mat reported breakfast in the tracker chat on 23 November 2026 with image 75b9b44b-2cda-40dc-9790-ac7cdabf6399. The image gives a rounded meal estimate of 380 kcal and 60 g protein.",
+      "name": "Chicken breast with Japanese pumpkin and mashed potato",
+      "meal_type": "breakfast",
+      "portion": "250 g chicken breast (weighed raw), 150 g Japanese pumpkin and 1 teaspoon mashed potato.",
+      "kcal": 380,
+      "protein_g": 60,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Chicken breast",
+          "portion": "250 g weighed raw",
+          "kcal": 300,
+          "protein_g": 58
+        },
+        {
+          "name": "Japanese pumpkin",
+          "portion": "150 g",
+          "kcal": 70,
+          "protein_g": 2
+        },
+        {
+          "name": "Mashed potato",
+          "portion": "1 teaspoon",
+          "kcal": 5,
+          "protein_g": 0
+        }
+      ],
+      "estimate_basis": "Supplied breakdown totals 375 kcal and 60 g protein: chicken breast 300 kcal/58 g, Japanese pumpkin 70 kcal/2 g, mashed potato 5 kcal/0 g. The image rounds the meal to 380 kcal, used here. Chicken quantity is explicitly raw weight."
+    },
+    {
+      "id": "chat-2026-11-23-dinner-fd53af0c-93a7-4bb4-ae04-719935493e51",
+      "date": "2026-11-23",
+      "source": "Mat confirmed this was his dinner in the tracker chat on 23 November 2026, with the revised nutrition breakdown in image fd53af0c-93a7-4bb4-ae04-719935493e51, and requested the name Chinese Skewer BBQ.",
+      "name": "Chinese Skewer BBQ",
+      "meal_type": "dinner",
+      "portion": "Cucumber salad; 5 shrimp skewers; 8 lamb skewers; 2 beef with chili skewers; 1 beef tendon skewer; 2 very lean beef skewers; shiitake mushroom; 4 lean chicken skewers; 20% of the mala squid.",
+      "kcal": 900,
+      "protein_g": 108,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Cucumber salad",
+          "kcal": 70,
+          "protein_g": 2
+        },
+        {
+          "name": "Shrimp",
+          "portion": "5 skewers",
+          "kcal": 125,
+          "protein_g": 25
+        },
+        {
+          "name": "Lamb",
+          "portion": "8 skewers",
+          "kcal": 200,
+          "protein_g": 24
+        },
+        {
+          "name": "Beef with chili",
+          "portion": "2 skewers",
+          "kcal": 60,
+          "protein_g": 8
+        },
+        {
+          "name": "Beef tendon",
+          "portion": "1 skewer",
+          "kcal": 70,
+          "protein_g": 12
+        },
+        {
+          "name": "Very lean beef",
+          "portion": "2 skewers",
+          "kcal": 50,
+          "protein_g": 9
+        },
+        {
+          "name": "Shiitake mushroom",
+          "kcal": 10,
+          "protein_g": 1
+        },
+        {
+          "name": "Lean chicken",
+          "portion": "4 skewers",
+          "kcal": 100,
+          "protein_g": 19
+        },
+        {
+          "name": "Mala squid",
+          "portion": "20%",
+          "kcal": 65,
+          "protein_g": 8
+        }
+      ],
+      "estimate_basis": "Original supplied component breakdown totals 750 kcal and 108 g protein. Mat added a 150 kcal allowance to this meal, making 900 kcal, with no change to protein or reported food portions. The allowance is not attributed to an invented ingredient.",
+      "calorie_adjustment_kcal": 150,
+      "correction_source": "Mat requested in the tracker chat on 23 November 2026: u can add 150 on the bbq on cal, no need to touch the protein. Increase the original 750 kcal dinner to 900 kcal; retain 108 g protein."
+    },
+    {
+      "id": "chat-2026-11-23-tofusan-eb83a6da65c7",
+      "date": "2026-11-23",
+      "source": "Mat requested in the tracker chat on 23 November 2026: and then add 1 Tofusan",
+      "name": "Protein Drink, Tofusan",
+      "meal_type": "drinks",
+      "portion": "1 drink",
+      "kcal": 210,
+      "protein_g": 31,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Same established Tofusan serving as previously logged: 210 kcal and 31 g protein."
+    },
+    {
+      "id": "chat-2026-11-23-salametti-milani-cf7498d846d0",
+      "date": "2026-11-23",
+      "source": "Mat reported in the tracker chat on 23 November 2026 that he ate a full Salametti Milani, specifying 310 kcal and 16 g protein instead of the usual half portion.",
+      "name": "Salametti Milani",
+      "meal_type": "snack",
+      "portion": "1 full salami (70 g)",
+      "kcal": 310,
+      "protein_g": 16,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Mat explicitly supplied 310 kcal and 16 g protein for a full salami. This doubles the previously recorded half-salami serving of 35 g, 155 kcal and 8 g protein."
+    },
+    {
+      "id": "chat-2026-11-24-dinner-14aaab3a-717d-4e7c-94de-ed358fa14d0a",
+      "date": "2026-11-24",
+      "source": "Mat supplied meal image 14aaab3a-717d-4e7c-94de-ed358fa14d0a in the tracker chat on 24 November 2026 and confirmed the meal category as Dinner.",
+      "name": "Beef steak with boiled eggs and mashed potatoes",
+      "meal_type": "dinner",
+      "portion": "200 g beef steak (weighed raw), 2 boiled eggs and approximately 150 g plain mashed potatoes; potatoes contain no butter, milk or oil.",
+      "kcal": 570,
+      "protein_g": 58,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Beef steak",
+          "portion": "200 g weighed raw",
+          "kcal": 300,
+          "protein_g": 42
+        },
+        {
+          "name": "Boiled eggs",
+          "portion": "2 eggs",
+          "kcal": 150,
+          "protein_g": 13
+        },
+        {
+          "name": "Plain mashed potatoes",
+          "portion": "Approximately 150 g; no butter, milk or oil",
+          "kcal": 120,
+          "protein_g": 3
+        }
+      ],
+      "estimate_basis": "Supplied breakdown totals 570 kcal and 58 g protein. Steak weight is explicitly raw. Calories assume a lean steak and the estimated potato portion; no added butter, milk or oil in the potatoes."
+    },
+    {
+      "id": "chat-2026-11-24-breakfast-0ade8f6d-e3e1-4018-ade8-ba487a88ad16",
+      "date": "2026-11-24",
+      "source": "Mat confirmed my breakfast in the tracker chat on 24 November 2026 with nutrition details in image 0ade8f6d-e3e1-4018-ade8-ba487a88ad16.",
+      "name": "Greek yogurt with blackberries and blueberries",
+      "meal_type": "breakfast",
+      "portion": "200 g Greek yogurt with approximately 60 g blackberries and blueberries combined.",
+      "kcal": 150,
+      "protein_g": 21,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Greek yogurt",
+          "portion": "200 g",
+          "kcal": 120,
+          "protein_g": 20
+        },
+        {
+          "name": "Blackberries and blueberries",
+          "portion": "Approximately 60 g combined",
+          "kcal": 30,
+          "protein_g": 1
+        }
+      ],
+      "estimate_basis": "Supplied breakfast breakdown gives Greek yogurt 120 kcal/20 g protein and mixed berries 30 kcal/1 g protein, totaling 150 kcal and 21 g protein. Yogurt brand and the split between berry varieties were not specified."
+    },
+    {
+      "id": "chat-2026-11-24-tofusan-3c45e66fa6f1",
+      "date": "2026-11-24",
+      "source": "Mat confirmed in the tracker chat on 24 November 2026: i had now 2 tofusan drinks",
+      "name": "Protein Drink, Tofusan",
+      "meal_type": "drinks",
+      "portion": "2 drinks",
+      "kcal": 420,
+      "protein_g": 62,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Two of the established Tofusan serving, each 210 kcal and 31 g protein: total 420 kcal and 62 g protein."
+    },
+    {
+      "date": "2026-11-25",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-25-dinner-b413885c-f99d-4581-96a8-f6a3a58884cf",
+      "source": "Mat reported dinner in tracker-chat image b413885c-f99d-4581-96a8-f6a3a58884cf on 25 November 2026 and explicitly clarified that the Ally protein drink was a separate drink, not dinner. Corrected by Mat using image aa27d14f-d974-4af6-a59b-9a7a91f02787: dinner is 660 kcal after the egg-portion correction, and daily protein changes from 192 g to approximately 190 g.",
+      "name": "Fried meat, egg salad, soup and oysters",
+      "meal_type": "dinner",
+      "portion": "5 pieces fried meat; 20% of the melinjo leaves with eggs; corrected salted egg salad portion; meat and mushroom soup; fresh oysters with greens.",
+      "kcal": 660,
+      "protein_g": 55,
+      "components": [
+        {
+          "name": "Fried meat",
+          "portion": "5 pieces",
+          "kcal": 300,
+          "protein_g": 25
+        },
+        {
+          "name": "Melinjo leaves with eggs",
+          "portion": "20%",
+          "kcal": 70,
+          "protein_g": 4
+        },
+        {
+          "name": "Salted egg salad",
+          "portion": "Corrected egg portion; exact revised amount not specified.",
+          "kcal": 60,
+          "protein_g": 5,
+          "estimate_basis": "Derived from the supplied dinner correction of minus 100 kcal and approximately 2 g protein. Original image listed three-quarters of an egg at 160 kcal / 7 g; later correction supersedes that estimate."
+        },
+        {
+          "name": "Meat and mushroom soup",
+          "kcal": 50,
+          "protein_g": 3
+        },
+        {
+          "name": "Fresh oysters with greens",
+          "kcal": 180,
+          "protein_g": 18
+        }
+      ],
+      "estimate_basis": "Latest supplied correction replaces dinner 760 kcal / 57 g protein with 660 kcal / approximately 55 g protein. The 100 kcal and approximately 2 g protein reduction is attributed to the egg portion. The salted egg salad component is derived by subtraction from the corrected dinner total; the exact revised egg quantity was not provided. The Ally protein drink remains a separate 210 kcal / 30 g entry."
+    },
+    {
+      "date": "2026-11-25",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-25-ally-b413885c-f99d-4581-96a8-f6a3a58884cf",
+      "source": "Mat reported dinner in tracker-chat image b413885c-f99d-4581-96a8-f6a3a58884cf on 25 November 2026 and explicitly clarified that the Ally protein drink was a separate drink, not dinner.",
+      "name": "Protein Drink, Ally",
+      "meal_type": "drinks",
+      "kcal": 210,
+      "protein_g": 30,
+      "estimate_basis": "Supplied Ally Protein drink row: 210 kcal and 30 g protein. Serving size and flavor were not specified."
+    },
+    {
+      "date": "2026-11-25",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-25-breakfast-fb957f6a-cb83-4824-9ffa-ee036629754f",
+      "source": "Mat confirmed breakfast and specified the protein bar and Starbucks pastry were post-gym snacks in tracker-chat image fb957f6a-cb83-4824-9ffa-ee036629754f on 25 November 2026.",
+      "name": "Shrimp with mashed potatoes, broccoli and carrots",
+      "meal_type": "breakfast",
+      "portion": "300 g shrimp, 120 g mashed potatoes, broccoli and carrots.",
+      "kcal": 490,
+      "protein_g": 79,
+      "estimate_basis": "Supplied breakfast row: 490 kcal and 79 g protein. Raw versus cooked shrimp weight and vegetable portions were not specified."
+    },
+    {
+      "date": "2026-11-25",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-25-starbucks-fb957f6a-cb83-4824-9ffa-ee036629754f",
+      "source": "Mat confirmed breakfast and specified the protein bar and Starbucks pastry were post-gym snacks in tracker-chat image fb957f6a-cb83-4824-9ffa-ee036629754f on 25 November 2026.",
+      "name": "Starbucks Christmas Tree pastry",
+      "meal_type": "snack",
+      "kcal": 400,
+      "protein_g": 6,
+      "notes": "Post-gym snack.",
+      "estimate_basis": "Supplied snack row: 400 kcal and approximately 6 g protein. No serving weight was reported; retain pastry description rather than assume the previously logged brownie."
+    },
+    {
+      "date": "2026-11-25",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-25-protein-bar-fb957f6a-cb83-4824-9ffa-ee036629754f",
+      "source": "Mat confirmed breakfast and specified the protein bar and Starbucks pastry were post-gym snacks in tracker-chat image fb957f6a-cb83-4824-9ffa-ee036629754f on 25 November 2026.",
+      "name": "Protein bar",
+      "meal_type": "snack",
+      "portion": "1 Mushisho protein bar",
+      "kcal": 200,
+      "protein_g": 20,
+      "notes": "Post-gym snack.",
+      "estimate_basis": "Supplied snack row: 200 kcal and 20 g protein."
+    },
+    {
+      "id": "chat-2026-11-26-breakfast-c609f873-6586-4bf2-b831-b27a547734b1",
+      "date": "2026-11-26",
+      "source": "Mat confirmed breakfast today in the tracker chat on 26 November 2026 (Bangkok), with image c609f873-6586-4bf2-b831-b27a547734b1.",
+      "name": "Greek yogurt with blackberries and blueberries",
+      "meal_type": "breakfast",
+      "portion": "250 g plain low-fat Greek yogurt with approximately 60 g blueberries and blackberries combined.",
+      "kcal": 180,
+      "protein_g": 26,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Plain low-fat Greek yogurt",
+          "portion": "250 g",
+          "kcal": 150,
+          "protein_g": 25
+        },
+        {
+          "name": "Blueberries and blackberries",
+          "portion": "Approximately 60 g combined",
+          "kcal": 30,
+          "protein_g": 1
+        }
+      ],
+      "estimate_basis": "Supplied breakfast breakdown totals 180 kcal and 26 g protein. Yogurt brand and individual berry amounts were not specified."
+    },
+    {
+      "id": "chat-2026-11-26-qminc-orange-juice-8d1ecc8b-044c-41de-85f0-10cd9d652bc9",
+      "date": "2026-11-26",
+      "source": "Mat confirmed also had this in the tracker chat on 26 November 2026 (Bangkok), with image 8d1ecc8b-044c-41de-85f0-10cd9d652bc9.",
+      "name": "Orange Juice, QminC",
+      "meal_type": "drinks",
+      "portion": "Sai Nam Phueng orange juice; serving size not specified.",
+      "kcal": 120,
+      "protein_g_low": 1,
+      "protein_g_high": 2,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Supplied drink information: 120 kcal and approximately 1-2 g protein. Preserve the reported protein range; serving volume was not provided."
     }
   ],
   "energy_profiles": [
@@ -2520,7 +3320,7 @@
       "date": "2026-11-13",
       "source": "Mat reported his morning weight after breakfast in Fitness log record on 13 November. Mat asked to close Friday after reporting his dinner. Mat rated Friday's overall fitness 9/10.",
       "weight_kg": 116.5,
-      "weight_note": "Morning weigh-in after breakfast.",
+      "weight_note": "",
       "intake_complete": true,
       "training_review": {
         "score": 9,
@@ -2582,6 +3382,38 @@
       "source": "Mat supplied image 49cd4b60-0c46-48c7-99dd-05d70a0263bf as his final food list for 21 November 2026 and explicitly requested: this will be my today, and then can close. nothing more.",
       "intake_complete": true,
       "intake_complete_source": "Mat requested closure of 21 November after providing his final food list and confirming nothing more."
+    },
+    {
+      "id": "2026-11-22",
+      "date": "2026-11-22",
+      "source": "Mat requested in the tracker chat on 22 November 2026: close, after confirming dinner and correcting the coffee count to one.",
+      "intake_complete": true,
+      "intake_complete_source": "Mat explicitly requested close on 22 November 2026 after logging lunch, Salametti Milani, dinner and one Americano."
+    },
+    {
+      "id": "2026-11-23",
+      "date": "2026-11-23",
+      "source": "Mat requested in the tracker chat on 23 November 2026: close today.",
+      "intake_complete": true,
+      "intake_complete_source": "Mat explicitly requested close today on 23 November 2026, after adding 150 kcal to Chinese Skewer BBQ and one Tofusan protein drink.",
+      "weight_kg": 114,
+      "weight_source": "Mat supplied image ed631731-3af2-45b6-95fb-b9abcce03f73 in the tracker chat: November 23: 114.0 kg, Mat.",
+      "weight_note": ""
+    },
+    {
+      "id": "2026-11-24",
+      "date": "2026-11-24",
+      "source": "Mat requested in the tracker chat on 24 November 2026: and close today",
+      "intake_complete": true,
+      "intake_complete_source": "Mat explicitly requested and close today on 24 November 2026, after confirming two Tofusan drinks alongside breakfast and dinner."
+    },
+    {
+      "id": "2026-11-25",
+      "date": "2026-11-25",
+      "source": "Mat confirmed in the tracker chat on 25 November 2026 (Bangkok): ok close today, after the dinner correction to 660 kcal and approximately 55 g protein.",
+      "intake_complete": true,
+      "weight_kg": 113.0,
+      "weight_source": "Mat reported in the tracker chat on 25 November 2026 (Bangkok): also today the weight was 113.0"
     }
   ],
   "exercise_library": [
