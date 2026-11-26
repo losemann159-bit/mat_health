@@ -3003,6 +3003,65 @@
       "estimated": true,
       "use_logged_kcal": true,
       "estimate_basis": "Supplied drink information: 120 kcal and approximately 1-2 g protein. Preserve the reported protein range; serving volume was not provided."
+    },
+    {
+      "id": "chat-2026-11-26-dinner-211d797b-88c7-44ab-8284-0cd927b1f709",
+      "date": "2026-11-26",
+      "source": "Mat confirmed dinner in the tracker chat on 26 November 2026 (Bangkok), with nutrition details from image 211d797b-88c7-44ab-8284-0cd927b1f709.",
+      "name": "Beef tenderloin with broccoli and carrots",
+      "meal_type": "dinner",
+      "portion": "Estimated 200 g beef tenderloin (weighed raw), approximately 150 g broccoli and 100 g carrots; no added oil.",
+      "kcal": 350,
+      "protein_g": 47,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Beef tenderloin",
+          "portion": "Assumed 200 g weighed raw",
+          "kcal": 260,
+          "protein_g": 42
+        },
+        {
+          "name": "Broccoli",
+          "portion": "Approximately 150 g",
+          "kcal": 50,
+          "protein_g": 4
+        },
+        {
+          "name": "Carrots",
+          "portion": "Approximately 100 g",
+          "kcal": 40,
+          "protein_g": 1
+        }
+      ],
+      "estimate_basis": "Supplied dinner estimate assumes 200 g raw beef tenderloin, broccoli and carrots with no added oil. Components total 350 kcal and 47 g protein."
+    },
+    {
+      "id": "chat-2026-11-26-salametti-milani-3d94c008bf56",
+      "date": "2026-11-26",
+      "source": "Mat reported in the tracker chat on 26 November 2026 (Bangkok): Salametti Milani 16 g and 310 cal.",
+      "name": "Salametti Milani",
+      "meal_type": "snack",
+      "portion": "1 full salami (70 g), matching the previously reported full serving.",
+      "kcal": 310,
+      "protein_g": 16,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Mat supplied 310 kcal and 16 g protein, matching his established full Salametti Milani serving. The 70 g serving weight follows the previously reported full salami."
+    },
+    {
+      "id": "chat-2026-11-26-whey-isolate-116117834a93",
+      "date": "2026-11-26",
+      "source": "Mat reported in the tracker chat on 26 November 2026 (Bangkok): Whey isolate shake 30g 140 cal.",
+      "name": "Whey isolate shake",
+      "meal_type": "drinks",
+      "portion": "1 shake",
+      "kcal": 140,
+      "protein_g": 30,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Mat supplied 140 kcal and 30 g protein for the whey isolate shake. Serving volume and powder weight were not specified."
     }
   ],
   "energy_profiles": [
@@ -3414,6 +3473,12 @@
       "intake_complete": true,
       "weight_kg": 113.0,
       "weight_source": "Mat reported in the tracker chat on 25 November 2026 (Bangkok): also today the weight was 113.0"
+    },
+    {
+      "id": "2026-11-26",
+      "date": "2026-11-26",
+      "source": "Mat confirmed in the tracker chat on 26 November 2026 (Bangkok): close today, after reporting dinner, Salametti Milani and a whey isolate shake.",
+      "intake_complete": true
     }
   ],
   "exercise_library": [
