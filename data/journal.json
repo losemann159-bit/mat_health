@@ -1356,6 +1356,181 @@
       "lifting_volume_kg": 5215,
       "notes": "Original exercise reports, with later corrections applied:\nbefore that i did 20squads bodyweight\n\njump on box and land in squad 6” 5x\njump on box and land in squad 12” 5x\njump on box and land in squad 18” 5x\njump on box and land in squad 24” 5x\n\njump on box and land in squad 24” 10x\nbut this one go down the other side too\n\njump on box and land in squad 24” 10x no going down other side\n\neveryone was squad landing\n\nFinal bench-press correction:\nbench press 10x 20kg\nbench press 5x 40kg\nbench press 5x 50kg\nbench press 5x 60kg\nbench press 3x 60kg\nbench press 10x 50kg\n\nsummarize like this\n\nrow (back) 10x 18kg\nrow 10x 27kg\nrow 10x 47.5kg\n\nrow 10x 47.5\nrow 10x  34\n\nFinal triceps report:\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n15x 15 kg triceps push down\n\n15x arm curl 22.5\n10x arm curl 27kg\n\n15x arm curl 22.5 kg\n\nCompletion report:\n75 min\n159 max\n122 average\n710 cal\n\nTotals verified against the final exercise list: 20 bodyweight squats, 40 box jumps, 38 bench-press reps, 50 back-row reps, 60 triceps-pushdown reps and 40 curl reps. Weighted exercise volume is 5,215 kg. The 75 minutes are the whole gym session; no separate cardio or block durations were reported.",
       "highlight": "40 box jumps up to 24 inches, all with squat landings; 20 bodyweight squats; 188 weighted reps across bench press, back row, triceps pushdown and curls. Total 248 reps and 5,215 kg lifting volume."
+    },
+    {
+      "id": "fitness-8f5bfc4f-9eeb-4747-a861-6877e37021f9",
+      "date": "2026-11-30",
+      "source": "Mat's completed Monday gym session in Checker - Fitness Workouts. All six exercises and 26 sets were checked against his full exercise list; completion measurements and later rest-period clarification were applied. The final chat assessment revised the rating to 9/10.",
+      "source_message_id": "8f5bfc4f-9eeb-4747-a861-6877e37021f9",
+      "completion_message_id": "dcf2e8f4-6dc8-4487-806f-bfa6a11ca15e",
+      "rest_message_id": "d5986dee-40ef-4f78-b160-0c93bc6b236c",
+      "rating_message_id": "20c5a8f8-c8ee-47f1-b45a-ece6cd8b0353",
+      "title": "Upper-body strength and core",
+      "minutes": 65,
+      "total_kcal": 520,
+      "average_hr": 98,
+      "peak_hr": 122,
+      "rating": 9,
+      "rating_source": "Final Fitness log assessment after the reported 10-30-second rests: 9/10, superseding the intermediate 8.5/10. Chat assessment, not a self-reported effort score.",
+      "muscles": [
+        "back",
+        "shoulders",
+        "chest",
+        "core",
+        "biceps",
+        "triceps"
+      ],
+      "incomplete": false,
+      "exercises": [
+        {
+          "name": "Rear Delt Fly",
+          "detail": "10 x rear delt fly at 18 kg\n12 x rear delt fly at 27 kg\n12 x rear delt fly at 27 kg\n12 x rear delt fly at 27 kg",
+          "sets": [
+            10,
+            12,
+            12,
+            12
+          ],
+          "unit": "reps",
+          "loads_kg": [
+            18,
+            27,
+            27,
+            27
+          ],
+          "muscles": [
+            "shoulders",
+            "back"
+          ],
+          "block": {
+            "name": "Strength & Core",
+            "detail": "10 x rear delt fly at 18 kg\n12 x rear delt fly at 27 kg\n12 x rear delt fly at 27 kg\n12 x rear delt fly at 27 kg\n15 x face pull at 11.3 kg\n15 x face pull at 11.3 kg\n15 x face pull at 11.3 kg\n15 x wide-grip seated row at 27 kg\n10 x wide-grip seated row at 41 kg\n10 x wide-grip seated row at 47.5 kg\n6 x wide-grip seated row at 54.5 kg\n6 x wide-grip seated row at 54.5 kg\n10 x wide-grip seated row at 41 kg\n12 x incline dumbbell press at 12 kg per hand\n12 x incline dumbbell press at 14 kg per hand\n12 x incline dumbbell press at 14 kg per hand\n12 x incline dumbbell press at 12 kg per hand\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n7 x abdominal machine at 31.5 kg\n10 x abdominal machine at 31.5 kg\n15 x abdominal machine at 40.5 kg\n15 x abdominal machine at 40.5 kg\n10 x abdominal machine at 40.5 kg"
+          }
+        },
+        {
+          "name": "Face Pull",
+          "detail": "15 x face pull at 11.3 kg\n15 x face pull at 11.3 kg\n15 x face pull at 11.3 kg",
+          "sets": [
+            15,
+            15,
+            15
+          ],
+          "unit": "reps",
+          "load": "11.3 kg every set",
+          "muscles": [
+            "shoulders",
+            "back"
+          ],
+          "measurement_note": "45 reps at the reported 11.3 kg. Equipment was not specified."
+        },
+        {
+          "name": "Wide-Grip Seated Row",
+          "detail": "15 x wide-grip seated row at 27 kg\n10 x wide-grip seated row at 41 kg\n10 x wide-grip seated row at 47.5 kg\n6 x wide-grip seated row at 54.5 kg\n6 x wide-grip seated row at 54.5 kg\n10 x wide-grip seated row at 41 kg",
+          "sets": [
+            15,
+            10,
+            10,
+            6,
+            6,
+            10
+          ],
+          "unit": "reps",
+          "loads_kg": [
+            27,
+            41,
+            47.5,
+            54.5,
+            54.5,
+            41
+          ],
+          "muscles": [
+            "back"
+          ],
+          "assisting_muscles": [
+            "biceps",
+            "shoulders"
+          ]
+        },
+        {
+          "name": "Incline Dumbbell Press",
+          "detail": "12 x incline dumbbell press at 12 kg per hand\n12 x incline dumbbell press at 14 kg per hand\n12 x incline dumbbell press at 14 kg per hand\n12 x incline dumbbell press at 12 kg per hand",
+          "sets": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "unit": "reps",
+          "loads_kg": [
+            12,
+            14,
+            14,
+            12
+          ],
+          "load": "per hand",
+          "equipment": "Dumbbells",
+          "muscles": [
+            "chest"
+          ],
+          "assisting_muscles": [
+            "shoulders",
+            "triceps"
+          ],
+          "measurement_note": "Loads are per hand. 48 reps; lifting volume includes both dumbbells: 1,248 kg."
+        },
+        {
+          "name": "Machine Multi-Press",
+          "detail": "10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg",
+          "sets": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "unit": "reps",
+          "load": "18 kg every set",
+          "equipment": "Multi-press machine",
+          "muscles": [
+            "chest",
+            "shoulders"
+          ],
+          "assisting_muscles": [
+            "triceps"
+          ],
+          "measurement_note": "40 reps at the reported 18 kg. Press angle was not specified; no doubling of the machine load."
+        },
+        {
+          "name": "Abdominal Machine",
+          "detail": "7 x abdominal machine at 31.5 kg\n10 x abdominal machine at 31.5 kg\n15 x abdominal machine at 40.5 kg\n15 x abdominal machine at 40.5 kg\n10 x abdominal machine at 40.5 kg",
+          "sets": [
+            7,
+            10,
+            15,
+            15,
+            10
+          ],
+          "unit": "reps",
+          "loads_kg": [
+            31.5,
+            31.5,
+            40.5,
+            40.5,
+            40.5
+          ],
+          "equipment": "Abdominal machine",
+          "muscles": [
+            "core"
+          ]
+        }
+      ],
+      "total_reps": 293,
+      "strength_reps": 293,
+      "total_sets": 26,
+      "lifting_volume_kg": 8138,
+      "rest_between_sets_seconds_low": 10,
+      "rest_between_sets_seconds_high": 30,
+      "notes": "Original exercise report:\n10 x rear delt fly at 18 kg\n12 x rear delt fly at 27 kg\n12 x rear delt fly at 27 kg\n12 x rear delt fly at 27 kg\n15 x face pull at 11.3 kg\n15 x face pull at 11.3 kg\n15 x face pull at 11.3 kg\n15 x wide-grip seated row at 27 kg\n10 x wide-grip seated row at 41 kg\n10 x wide-grip seated row at 47.5 kg\n6 x wide-grip seated row at 54.5 kg\n6 x wide-grip seated row at 54.5 kg\n10 x wide-grip seated row at 41 kg\n12 x incline dumbbell press at 12 kg per hand\n12 x incline dumbbell press at 14 kg per hand\n12 x incline dumbbell press at 14 kg per hand\n12 x incline dumbbell press at 12 kg per hand\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n10 x machine multi-press at 18 kg\n7 x abdominal machine at 31.5 kg\n10 x abdominal machine at 31.5 kg\n15 x abdominal machine at 40.5 kg\n15 x abdominal machine at 40.5 kg\n10 x abdominal machine at 40.5 kg\n\nCompletion report:\ndone today \n520 cal\n122 max\n98 average \n65 minutes\n\nLater rest clarification:\ni think it was way more intense because only 10-30 sec break between sets\n\n65 minutes is the whole gym session. No separate cardio or block duration was reported. 26 sets and 293 reps. Total lifting volume 8,138 kg includes both dumbbells for incline press; machine loads are not doubled.",
+      "highlight": "26 sets and 293 reps across six strength and core exercises; 8,138 kg lifting volume, with reported rests of 10-30 seconds between sets."
     }
   ],
   "attendance": {
@@ -3062,6 +3237,537 @@
       "estimated": true,
       "use_logged_kcal": true,
       "estimate_basis": "Mat supplied 140 kcal and 30 g protein for the whey isolate shake. Serving volume and powder weight were not specified."
+    },
+    {
+      "date": "2026-11-27",
+      "source": "Mat confirmed breakfast in the tracker chat on 27 November 2026 (Bangkok), supplying image 0698fba6-4ce6-4f5c-b144-127899074251. The yogurt, fruit, whey isolate drink and tuna together total 380 kcal and 72 g protein.",
+      "meal_type": "breakfast",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-27-breakfast-yogurt-0698fba6-4ce6-4f5c-b144-127899074251",
+      "name": "Chobani Greek yogurt with grapes and blueberries",
+      "portion": "160 g Chobani Greek yogurt with 50 g grapes and blueberries combined.",
+      "kcal": 120,
+      "protein_g": 17,
+      "components": [
+        {
+          "name": "Chobani Greek yogurt",
+          "portion": "160 g",
+          "kcal": 90,
+          "protein_g": 16
+        },
+        {
+          "name": "Grapes and blueberries",
+          "portion": "50 g combined",
+          "kcal": 30,
+          "protein_g": 1
+        }
+      ],
+      "estimate_basis": "Supplied rows: yogurt 90 kcal / 16 g protein plus fruit 30 kcal / 1 g protein. No specific yogurt variety or split between the fruits was given."
+    },
+    {
+      "date": "2026-11-27",
+      "source": "Mat confirmed breakfast in the tracker chat on 27 November 2026 (Bangkok), supplying image 0698fba6-4ce6-4f5c-b144-127899074251. The yogurt, fruit, whey isolate drink and tuna together total 380 kcal and 72 g protein.",
+      "meal_type": "breakfast",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-27-breakfast-whey-0698fba6-4ce6-4f5c-b144-127899074251",
+      "name": "Whey isolate shake",
+      "portion": "1 drink with breakfast",
+      "kcal": 140,
+      "protein_g": 30,
+      "estimate_basis": "Supplied breakfast row: 140 kcal and 30 g protein. Serving volume and powder weight were not provided."
+    },
+    {
+      "date": "2026-11-27",
+      "source": "Mat confirmed breakfast in the tracker chat on 27 November 2026 (Bangkok), supplying image 0698fba6-4ce6-4f5c-b144-127899074251. The yogurt, fruit, whey isolate drink and tuna together total 380 kcal and 72 g protein.",
+      "meal_type": "breakfast",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-27-breakfast-tuna-0698fba6-4ce6-4f5c-b144-127899074251",
+      "name": "Tuna in water",
+      "portion": "1 can",
+      "kcal": 120,
+      "protein_g": 25,
+      "estimate_basis": "Supplied breakfast row: one can of tuna in water, 120 kcal and 25 g protein. Brand and can weight were not specified."
+    },
+    {
+      "date": "2026-11-27",
+      "source": "Mat supplied Friday, November 27 food image a65bd8ec-3efd-4400-aaa6-df9b8760925f in the tracker chat on 29 November 2026 (Bangkok), then confirmed the grilled chicken, red ant egg omelette, Sai Ua and duck larb were dinner.",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-27-smoothie-a65bd8ec-3efd-4400-aaa6-df9b8760925f",
+      "name": "Mixed berry smoothie",
+      "meal_type": "drinks",
+      "portion": "No sugar; serving size not specified.",
+      "kcal": 120,
+      "protein_g": 2,
+      "estimate_basis": "Supplied Friday food log gives 120 kcal and 2 g protein for the mixed berry smoothie, no sugar."
+    },
+    {
+      "date": "2026-11-27",
+      "source": "Mat supplied Friday, November 27 food image a65bd8ec-3efd-4400-aaa6-df9b8760925f in the tracker chat on 29 November 2026 (Bangkok), then confirmed the grilled chicken, red ant egg omelette, Sai Ua and duck larb were dinner.",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-27-dinner-a65bd8ec-3efd-4400-aaa6-df9b8760925f",
+      "name": "Grilled chicken, Sai Ua, duck larb and omelette",
+      "meal_type": "dinner",
+      "portion": "15% of the grilled chicken, 5% of the red ant egg omelette, 5 of 20 Sai Ua pieces and 40% of the duck larb.",
+      "kcal": 495,
+      "protein_g": 40,
+      "components": [
+        {
+          "name": "Grilled chicken",
+          "portion": "15%",
+          "kcal": 90,
+          "protein_g": 10
+        },
+        {
+          "name": "Red ant egg omelette",
+          "portion": "5%",
+          "kcal": 25,
+          "protein_g": 1
+        },
+        {
+          "name": "Sai Ua",
+          "portion": "5 of 20 pieces",
+          "kcal": 210,
+          "protein_g": 11
+        },
+        {
+          "name": "Duck larb",
+          "portion": "40%",
+          "kcal": 170,
+          "protein_g": 18
+        }
+      ],
+      "estimate_basis": "The four supplied dinner rows total 495 kcal and 40 g protein. Breakfast was already recorded at 380 kcal / 72 g, and the separately logged smoothie adds 120 kcal / 2 g, matching the supplied Friday total of 995 kcal / 114 g. Usual drinks remain supplied by the saved routine."
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Mat supplied Saturday, November 28 food image 582a955c-e8b6-4d1c-b76a-abbfdd2207e6 in the tracker chat on 29 November 2026 (Bangkok), explicitly identifying the red-marked items as breakfast and yellow-marked items as dinner.",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-28-breakfast-582a955c-e8b6-4d1c-b76a-abbfdd2207e6",
+      "name": "Egg, sausages, chicken ham, mushrooms, yogurt and fruit",
+      "meal_type": "breakfast",
+      "portion": "50 g Greek yogurt, 10 g dragon fruit, 10 g grapefruit, 1 small chicken sausage, 1 small pork sausage, 1 boiled egg, 75 g grilled mushrooms, 3 slices chicken ham and 1 fresh plum.",
+      "components": [
+        {
+          "name": "Greek yogurt",
+          "portion": "50 g",
+          "kcal": 30,
+          "protein_g": 5
+        },
+        {
+          "name": "Dragon fruit",
+          "portion": "10 g",
+          "kcal": 6,
+          "protein_g": 0
+        },
+        {
+          "name": "Grapefruit",
+          "portion": "10 g",
+          "kcal": 4,
+          "protein_g": 0
+        },
+        {
+          "name": "Chicken sausage",
+          "portion": "1 small",
+          "kcal": 80,
+          "protein_g": 6
+        },
+        {
+          "name": "Pork sausage",
+          "portion": "1 small",
+          "kcal": 120,
+          "protein_g": 5
+        },
+        {
+          "name": "Boiled egg",
+          "portion": "1 egg",
+          "kcal": 75,
+          "protein_g": 6
+        },
+        {
+          "name": "Grilled mushrooms",
+          "portion": "75 g",
+          "kcal": 25,
+          "protein_g": 2
+        },
+        {
+          "name": "Chicken ham",
+          "portion": "3 slices",
+          "kcal": 50,
+          "protein_g": 9
+        },
+        {
+          "name": "Fresh plum",
+          "portion": "1 plum",
+          "kcal": 30,
+          "protein_g": 1
+        }
+      ],
+      "kcal": 420,
+      "protein_g": 34,
+      "estimate_basis": "The nine red-marked rows in the supplied Saturday food log sum to 420 kcal and 34 g protein. Portions and estimates are retained as reported."
+    },
+    {
+      "date": "2026-11-28",
+      "source": "Mat supplied Saturday, November 28 food image 582a955c-e8b6-4d1c-b76a-abbfdd2207e6 in the tracker chat on 29 November 2026 (Bangkok), explicitly identifying the red-marked items as breakfast and yellow-marked items as dinner.",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-28-dinner-582a955c-e8b6-4d1c-b76a-abbfdd2207e6",
+      "name": "Grilled beef, pork and frog legs with soups and papaya salad",
+      "meal_type": "dinner",
+      "portion": "10 pieces lean grilled beef, 2 pieces crispy pork belly, 1 spoonful Nor Mai soup, 2 pieces fried frog legs, 2 pieces Khaep Moo, 3 spoonfuls boiled pork soup, 50 g super lean sun-dried pork and 2 spoonfuls papaya salad.",
+      "components": [
+        {
+          "name": "Lean grilled beef",
+          "portion": "10 pieces",
+          "kcal": 425,
+          "protein_g": 70
+        },
+        {
+          "name": "Crispy pork belly",
+          "portion": "2 pieces",
+          "kcal": 85,
+          "protein_g": 2
+        },
+        {
+          "name": "Nor Mai soup",
+          "portion": "1 spoonful",
+          "kcal": 10,
+          "protein_g": 0.5
+        },
+        {
+          "name": "Fried frog legs",
+          "portion": "2 pieces",
+          "kcal": 110,
+          "protein_g": 11
+        },
+        {
+          "name": "Khaep Moo",
+          "portion": "2 pieces",
+          "kcal": 90,
+          "protein_g": 10
+        },
+        {
+          "name": "Boiled pork soup",
+          "portion": "3 spoonfuls",
+          "kcal": 90,
+          "protein_g": 11
+        },
+        {
+          "name": "Super lean sun-dried pork",
+          "portion": "50 g",
+          "kcal": 110,
+          "protein_g": 17
+        },
+        {
+          "name": "Papaya salad",
+          "portion": "2 spoonfuls",
+          "kcal": 30,
+          "protein_g": 1
+        }
+      ],
+      "kcal": 950,
+      "protein_g": 122.5,
+      "estimate_basis": "The eight yellow-marked rows sum to 950 kcal and 122.5 g protein. Together with breakfast this is 1,370 kcal and 156.5 g protein, matching the image total of 1,370 kcal and rounded 157 g protein. Usual drinks remain supplied by the saved routine."
+    },
+    {
+      "date": "2026-11-29",
+      "source": "Mat supplied Sunday, November 29 food image 4c7f11bb-b58d-48d3-8667-41d267f21487 in the tracker chat on 29 November 2026 (Bangkok). Apply his immediately preceding colour key: red is breakfast and yellow is dinner.",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-29-breakfast-4c7f11bb-b58d-48d3-8667-41d267f21487",
+      "name": "Egg, sausages, chicken ham, mushrooms, yogurt and fruit",
+      "meal_type": "breakfast",
+      "portion": "50 g Greek yogurt, 10 g dragon fruit, 10 g grapefruit, 1 small chicken sausage, 1 small pork sausage, 1 boiled egg, 75 g grilled mushrooms, 3 slices chicken ham and 1 fresh plum.",
+      "components": [
+        {
+          "name": "Greek yogurt",
+          "portion": "50 g",
+          "kcal": 30,
+          "protein_g": 5
+        },
+        {
+          "name": "Dragon fruit",
+          "portion": "10 g",
+          "kcal": 6,
+          "protein_g": 0
+        },
+        {
+          "name": "Grapefruit",
+          "portion": "10 g",
+          "kcal": 4,
+          "protein_g": 0
+        },
+        {
+          "name": "Chicken sausage",
+          "portion": "1 small",
+          "kcal": 80,
+          "protein_g": 6
+        },
+        {
+          "name": "Pork sausage",
+          "portion": "1 small",
+          "kcal": 120,
+          "protein_g": 5
+        },
+        {
+          "name": "Boiled egg",
+          "portion": "1 egg",
+          "kcal": 75,
+          "protein_g": 6
+        },
+        {
+          "name": "Grilled mushrooms",
+          "portion": "75 g",
+          "kcal": 25,
+          "protein_g": 2
+        },
+        {
+          "name": "Chicken ham",
+          "portion": "3 slices",
+          "kcal": 50,
+          "protein_g": 9
+        },
+        {
+          "name": "Fresh plum",
+          "portion": "1 plum",
+          "kcal": 30,
+          "protein_g": 1
+        }
+      ],
+      "kcal": 420,
+      "protein_g": 34,
+      "estimate_basis": "The nine red-marked rows in the supplied Sunday food log repeat the same food and portions as Saturday breakfast, totaling 420 kcal and 34 g protein. This is a separately reported Sunday meal."
+    },
+    {
+      "id": "chat-2026-11-29-dinner-4c7f11bb-b58d-48d3-8667-41d267f21487",
+      "date": "2026-11-29",
+      "source": "Mat supplied Sunday, November 29 food image 4c7f11bb-b58d-48d3-8667-41d267f21487 in the tracker chat on 29 November 2026 (Bangkok). Apply his immediately preceding colour key: red is breakfast and yellow is dinner.",
+      "name": "Greek salad, tabbouleh, kebab and grilled meats",
+      "meal_type": "dinner",
+      "portion": "40% of the Greek salad, 30% of the tabbouleh, 50% of the minced meat kebab, 50% of the grilled red meat and 50% of the grilled chicken.",
+      "kcal": 755,
+      "protein_g": 60,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Greek salad",
+          "portion": "40%",
+          "kcal": 260,
+          "protein_g": 9
+        },
+        {
+          "name": "Tabbouleh",
+          "portion": "30%",
+          "kcal": 105,
+          "protein_g": 3
+        },
+        {
+          "name": "Minced meat kebab",
+          "portion": "50%",
+          "kcal": 150,
+          "protein_g": 12
+        },
+        {
+          "name": "Grilled red meat",
+          "portion": "50%",
+          "kcal": 125,
+          "protein_g": 16
+        },
+        {
+          "name": "Grilled chicken",
+          "portion": "50%",
+          "kcal": 115,
+          "protein_g": 20
+        }
+      ],
+      "estimate_basis": "The five yellow-marked dinner rows sum to 755 kcal and 60 g protein. Combined with breakfast, the supplied Sunday food totals are 1,175 kcal and 94 g protein. Meat species and gram weights were not specified. Usual drinks remain supplied by the saved routine."
+    },
+    {
+      "id": "chat-2026-11-27-hennessy-0481ea77-0d0a-432f-9cda-831c26e7a038",
+      "date": "2026-11-27",
+      "source": "Mat supplied image 0481ea77-0d0a-432f-9cda-831c26e7a038 in the tracker chat on 29 November 2026 and explicitly assigned it to Friday, 27 November. His Friday date overrides the Saturday wording in the image.",
+      "name": "Hennessy cognac",
+      "meal_type": "drinks",
+      "portion": "14 shots of 15 ml each (210 ml total).",
+      "kcal": 420,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Mat supplied the agreed estimate of 30 kcal per 15 ml shot: 14 shots x 30 kcal = 420 kcal. Logged with the Friday night outing."
+    },
+    {
+      "id": "chat-2026-11-29-whey-isolate-028ef5f892e7",
+      "date": "2026-11-29",
+      "source": "Mat confirmed in the tracker chat on 29 November 2026 (Bangkok): today add 1 more isolate shake and then close.",
+      "name": "Whey isolate shake",
+      "meal_type": "drinks",
+      "portion": "1 shake",
+      "kcal": 140,
+      "protein_g": 30,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "One additional whey isolate shake using the established serving of 140 kcal and 30 g protein. This entry adds one shake; no earlier Sunday shake was recorded."
+    },
+    {
+      "id": "chat-2026-11-30-breakfast-0e7c0ad9-d7e8-404d-ab60-2beab6bcc0ed",
+      "date": "2026-11-30",
+      "source": "Mat reported breakfast in the tracker chat on 30 November 2026 (Bangkok), supplying image 0e7c0ad9-d7e8-404d-ab60-2beab6bcc0ed.",
+      "name": "Chobani Greek yogurt with grapes",
+      "meal_type": "breakfast",
+      "portion": "160 g Chobani Greek yogurt with 50 g grapes.",
+      "kcal": 125,
+      "protein_g": 16,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Chobani Greek yogurt",
+          "portion": "160 g",
+          "kcal": 90,
+          "protein_g": 16
+        },
+        {
+          "name": "Grapes",
+          "portion": "50 g",
+          "kcal": 35,
+          "protein_g": 0
+        }
+      ],
+      "estimate_basis": "Supplied breakfast estimate: yogurt 90 kcal / 16 g protein plus grapes 35 kcal / 0 g protein."
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Mat supplied his food summary in tracker-chat image 2b2cab8a-38d9-4c3f-a8d7-fa332c2b398e on 30 November 2026 (Bangkok), then confirmed the Kanori hand rolls were dinner. Breakfast was already recorded.",
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-30-protein-bar-2b2cab8a-38d9-4c3f-a8d7-fa332c2b398e",
+      "name": "Protein bar",
+      "meal_type": "snack",
+      "portion": "1 Mushisho protein bar",
+      "kcal": 200,
+      "protein_g": 20,
+      "estimated": true,
+      "estimate_basis": "Supplied food summary: 200 kcal and 20 g protein."
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Mat supplied his food summary in tracker-chat image 2b2cab8a-38d9-4c3f-a8d7-fa332c2b398e on 30 November 2026 (Bangkok), then confirmed the Kanori hand rolls were dinner. Breakfast was already recorded.",
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-30-gatorade-zero-2b2cab8a-38d9-4c3f-a8d7-fa332c2b398e",
+      "name": "Gatorade Zero",
+      "meal_type": "drinks",
+      "kcal": 0,
+      "protein_g": 0,
+      "estimated": false,
+      "estimate_basis": "Supplied food summary: 0 kcal and 0 g protein; serving size not specified."
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Mat supplied his food summary in tracker-chat image 2b2cab8a-38d9-4c3f-a8d7-fa332c2b398e on 30 November 2026 (Bangkok), then confirmed the Kanori hand rolls were dinner. Breakfast was already recorded.",
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-30-kanori-hand-rolls-2b2cab8a-38d9-4c3f-a8d7-fa332c2b398e",
+      "name": "Kanori hand rolls",
+      "meal_type": "dinner",
+      "portion": "50% of the serving",
+      "kcal": 600,
+      "protein_g": 45,
+      "estimated": true,
+      "estimate_basis": "Supplied estimate for the half portion eaten: 600 kcal and 45 g protein. The number and fillings of the hand rolls were not specified."
+    },
+    {
+      "id": "chat-2026-11-30-chicken-breast-b1ba2ddf-3cb1-4117-839c-d44507319e0e",
+      "date": "2026-11-30",
+      "source": "Mat supplied updated food summary image b1ba2ddf-3cb1-4117-839c-d44507319e0e on 30 November 2026 (Bangkok), then confirmed the three 7-Eleven chicken breasts were part of dinner. The other listed foods were already recorded.",
+      "name": "7-Eleven chicken breast",
+      "meal_type": "dinner",
+      "portion": "3 chicken breasts",
+      "kcal": 240,
+      "protein_g": 51,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Supplied total for all three chicken breasts: 240 kcal and 51 g protein (80 kcal and 17 g protein each). Weight and flavor were not specified."
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Mat confirmed in the tracker chat on 30 November 2026 (Bangkok): log the ally drink and the isolate. This confirms the earlier plan for one Ally drink and one whey isolate shake.",
+      "meal_type": "drinks",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-30-ally-506252d5dedb",
+      "name": "Protein Drink, Ally",
+      "portion": "1 drink",
+      "kcal": 210,
+      "protein_g": 30,
+      "estimate_basis": "Established Ally serving: 210 kcal and 30 g protein, as previously supplied. Volume and flavor not specified."
+    },
+    {
+      "date": "2026-11-30",
+      "source": "Mat confirmed in the tracker chat on 30 November 2026 (Bangkok): log the ally drink and the isolate. This confirms the earlier plan for one Ally drink and one whey isolate shake.",
+      "meal_type": "drinks",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-11-30-whey-isolate-506252d5dedb",
+      "name": "Whey isolate shake",
+      "portion": "1 shake",
+      "kcal": 140,
+      "protein_g": 30,
+      "estimate_basis": "Established whey isolate serving: 140 kcal and 30 g protein."
+    },
+    {
+      "id": "chat-2026-12-01-proten-b1839954-02ad-4182-b977-8a317035596f",
+      "date": "2026-12-01",
+      "source": "Mat supplied his 1 December 2026 food log in tracker-chat image b1839954-02ad-4182-b977-8a317035596f. The Proten protein drink is listed separately from the beef tenderloin meal.",
+      "name": "Protein Drink, Proten",
+      "meal_type": "drinks",
+      "kcal": 200,
+      "protein_g": 35,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "estimate_basis": "Supplied Proten protein drink row: 200 kcal and 35 g protein. Serving volume and flavor were not specified."
+    },
+    {
+      "id": "chat-2026-12-01-beef-tenderloin-b1839954-02ad-4182-b977-8a317035596f",
+      "date": "2026-12-01",
+      "source": "Mat supplied his 1 December 2026 food log in tracker-chat image b1839954-02ad-4182-b977-8a317035596f with the portions eaten, then explicitly confirmed the beef tenderloin with broccoli, carrots and mashed potatoes was breakfast.",
+      "name": "Beef tenderloin with broccoli, carrots and mashed potatoes",
+      "meal_type": "breakfast",
+      "portion": "90% of the beef tenderloin, all broccoli and carrots, and 60% of the mashed potatoes.",
+      "kcal": 385,
+      "protein_g": 44,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Beef tenderloin",
+          "portion": "90% eaten",
+          "kcal": 235,
+          "protein_g": 38
+        },
+        {
+          "name": "Broccoli",
+          "portion": "100% eaten",
+          "kcal": 50,
+          "protein_g": 4
+        },
+        {
+          "name": "Carrots",
+          "portion": "100% eaten",
+          "kcal": 40,
+          "protein_g": 1
+        },
+        {
+          "name": "Mashed potatoes",
+          "portion": "60% eaten",
+          "kcal": 60,
+          "protein_g": 1
+        }
+      ],
+      "estimate_basis": "Supplied portion-adjusted rows total 385 kcal and 44 g protein. Weights and preparation details were not specified; percentages already reflected in these values."
     }
   ],
   "energy_profiles": [
@@ -3322,6 +4028,33 @@
       "minutes": 42,
       "total_kcal": 321,
       "note": "Separate cardio session after dancing. Apple Watch session calories."
+    },
+    {
+      "id": "chat-2026-11-27-dancing-900316eb54d1",
+      "date": "2026-11-27",
+      "source": "Mat reported in the tracker chat on 29 November 2026 (Bangkok) that on Friday, 27 November, he did not go to the gym and instead danced for 3 hours, burning 1,740 calories, with peak heart rate 125 and average 110.",
+      "name": "Extra Corriculum",
+      "activity_type": "dancing",
+      "minutes": 187,
+      "total_kcal": 1741,
+      "average_hr": 110,
+      "peak_hr": 125,
+      "detail": "so on Friday i did nit go to the gym but i went to dance, i burned 1740 calories\nduration 3 hours peak heartrate at 125\naverage 110\n\nLater precise report in Fitness log:\nif u were to rate my 3 hour 7 min dancing session at 1741 calories what would u rate that\n\ni even pressed pause when i sat down",
+      "note": "Friday-night dancing. Updated precise session report: 187 minutes (3 hours 7 minutes) and 1,741 kcal. Mat paused his Apple Watch during seated breaks, so the recorded duration excludes those breaks. Calories remain recorded as session calories; the user did not identify them as active-only calories. Retain the previously reported average heart rate 110 bpm and peak 125 bpm, and the legs, arms and back muscle emphasis. Mat explicitly did not attend the gym that Friday. Keep the Friday journal date despite Saturday labels in Fitness log assistant summaries.",
+      "muscles": [
+        "quads",
+        "hamstrings",
+        "calves",
+        "biceps",
+        "triceps",
+        "forearms",
+        "back"
+      ],
+      "muscle_source": "Mat clarified in the tracker chat on 29 November 2026 that Friday dancing was very heavy on legs, arms and back, and requested these regions on the body map.",
+      "correction_source": "Mat supplied the precise dancing duration and calories in Fitness log user message 53a875c9-0a64-4c43-b12f-3c76b78904da on 29 November 2026: 3 hour 7 min dancing session at 1741 calories. In later user message 39376561-2985-4370-8607-81bd026c638a, he clarified that he paused the watch whenever he sat down. Keep the outing on Friday, 27 November, as Mat explicitly directed in this tracker chat.",
+      "correction_message_id": "53a875c9-0a64-4c43-b12f-3c76b78904da",
+      "pause_confirmation_message_id": "39376561-2985-4370-8607-81bd026c638a",
+      "seated_breaks_paused": true
     }
   ],
   "daily_energy": [
@@ -3478,6 +4211,39 @@
       "id": "2026-11-26",
       "date": "2026-11-26",
       "source": "Mat confirmed in the tracker chat on 26 November 2026 (Bangkok): close today, after reporting dinner, Salametti Milani and a whey isolate shake.",
+      "intake_complete": true
+    },
+    {
+      "id": "2026-11-27",
+      "date": "2026-11-27",
+      "source": "Mat reported in the tracker chat on 29 November 2026 (Bangkok) that on Friday, 27 November, he did not go to the gym and instead danced for 3 hours, burning 1,740 calories, with peak heart rate 125 and average 110. Mat confirmed in the tracker chat on 29 November 2026 (Bangkok): close friday and sat.",
+      "gym_attendance": "missed",
+      "gym_attendance_source": "Mat reported in the tracker chat on 29 November 2026 (Bangkok) that on Friday, 27 November, he did not go to the gym and instead danced for 3 hours, burning 1,740 calories, with peak heart rate 125 and average 110.",
+      "training_review": {
+        "score": 9.5,
+        "note": "Mat rated Friday dancing 9.5/10 in his latest tracker-chat reply on 29 November 2026 and described it as very heavy on legs, arms and back."
+      },
+      "training_review_source": "Mat answered 9.5 to the question asking what rating to show for Friday dancing; this later answer supersedes his preceding 9/10 message.",
+      "intake_complete": true
+    },
+    {
+      "id": "2026-11-28",
+      "date": "2026-11-28",
+      "source": "Mat confirmed in the tracker chat on 29 November 2026 (Bangkok): close friday and sat.",
+      "intake_complete": true
+    },
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "source": "Mat confirmed in the tracker chat on 29 November 2026 (Bangkok): today add 1 more isolate shake and then close.",
+      "intake_complete": true
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "source": "Mat reported in the tracker chat on 30 November 2026 (Bangkok): weight was same today. This refers to the latest recorded weigh-in of 113.0 kg on 25 November 2026. Mat confirmed in the tracker chat on 30 November 2026 (Bangkok): close today, after logging the Ally protein drink and whey isolate shake.",
+      "weight_kg": 113.0,
+      "weight_source": "Mat reported in the tracker chat on 30 November 2026 (Bangkok): weight was same today. This refers to the latest recorded weigh-in of 113.0 kg on 25 November 2026.",
       "intake_complete": true
     }
   ],

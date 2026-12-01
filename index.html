@@ -1045,8 +1045,8 @@ function journalIcon(kind, className){
 }
 function workoutMetrics(w,activities){
   const extra=activityTotals(activities),estimated=w.estimate;
-  const gymLow=estimated?estimated.minutes_low:w.minutes, gymHigh=estimated?estimated.minutes_high:w.minutes;
-  const gymKcal=estimated?estimated.total_kcal:w.total_kcal;
+  const gymLow=w.activityOnly?0:estimated?estimated.minutes_low:w.minutes, gymHigh=w.activityOnly?0:estimated?estimated.minutes_high:w.minutes;
+  const gymKcal=w.activityOnly?0:estimated?estimated.total_kcal:w.total_kcal;
   const low=addKnown(gymLow,extra.minutes),high=addKnown(gymHigh,extra.minutes),calories=addKnown(gymKcal,extra.kcal);
   const metrics=element('div','card-metrics');
   function stat(icon,label,value,unit,detail){
@@ -1059,7 +1059,7 @@ function workoutMetrics(w,activities){
     box.append(line);
     return box;
   }
-  const includes=activities.length>0;
+  const includes=activities.length>0&&!w.activityOnly;
   const durationKnown=low!==null&&high!==null;
   metrics.append(stat('clock','Duration',durationKnown?spanText(low,high):'—',' min',includes&&durationKnown?spanText(gymLow,gymHigh)+' min gym + '+fmt(extra.minutes)+' min additional activity':''));
   const burn=stat('flame',w.attendanceOnly?'Est. kcal':'Total KCal',calories===null?'—':fmt(calories),' kcal',includes&&calories!==null?fmt(gymKcal)+' kcal gym + '+fmt(extra.kcal)+' kcal additional activity':'');
@@ -1077,7 +1077,7 @@ function card(w, previous, activities) {
   const n=element('article','card'),head=element('div','card-head'),map=element('div','map');
   const groups=Array.isArray(w.muscles)?w.muscles.filter(x=>names[x]):[];
   const meta=element('div','card-meta');
-  meta.append(element('b','','Workout #'+w.number));
+  meta.append(element('b','',w.activityOnly?'Additional activity':'Workout #'+w.number));
   const identity=element('div','card-identity');
   const date = element('time','',shortJournalDate(w.date));
   date.dateTime = w.date;
@@ -1096,6 +1096,7 @@ function card(w, previous, activities) {
     n.append(head);
     return {header:n,blocks:new Map(),previous,date:date.textContent,notes:'',activities};
   }
+  if(w.activityOnly)n.classList.add('activity-only');
   const assisting=[...new Set((w.exercises||[]).flatMap(e=>e.assisting_muscles||[]))].filter(x=>names[x]&&!groups.includes(x));
   map.append(figure('Front',groups,assisting),figure('Back',groups,assisting));
   head.append(map);
@@ -1106,7 +1107,7 @@ function card(w, previous, activities) {
     if (!blocks.has(name)) blocks.set(name,[]);
     blocks.get(name).push(exercise);
   }
-  return {header:n,workoutId:w.id,blocks,previous,date:date.textContent,notes:blocks.size?'':w.highlight||w.notes||'No exercises logged.',activities};
+  return {header:n,workoutId:w.id,blocks,previous,date:date.textContent,notes:w.activityOnly||blocks.size?'':w.highlight||w.notes||'No exercises logged.',activities};
 }
 function renderWorkoutBoard(cards) {
   const grid=byId('cards');
@@ -1798,7 +1799,14 @@ let gymAttendance={days:new Map(),timeline:[]};
 const singleWorkout=window.matchMedia('(max-width:740px)');
 let lastVisibleWorkout=null; // null follows the newest logged session on refresh.
 function workoutWindow() {
-  const rows=gymAttendance.timeline;
+  const rows=[...gymAttendance.timeline],dates=new Set(rows.map(w=>w.date));
+  for(const activity of journalData.activities||[]){
+    if(dates.has(activity.date))continue;
+    dates.add(activity.date);
+    const muscles=[...new Set((journalData.activities||[]).filter(a=>a.date===activity.date).flatMap(a=>a.muscles||[]))];
+    rows.push({id:'activity:'+activity.date,date:activity.date,activityOnly:true,muscles});
+  }
+  rows.sort((a,b)=>a.date.localeCompare(b.date));
   const count=Math.min(singleWorkout.matches?1:3,rows.length);
   const anchor=lastVisibleWorkout===null?-1:rows.findIndex(w=>w.id===lastVisibleWorkout);
   const end=anchor<0?rows.length:Math.min(rows.length,Math.max(count,anchor+1));
@@ -1821,7 +1829,10 @@ function showWorkoutWindow() {
   renderWorkoutBoard(cards);
   byId('older-workout').disabled=start===0;
   byId('newer-workout').disabled=end===rows.length;
-  byId('recent-title').textContent=end===rows.length?(singleWorkout.matches?'Latest Workout':'Last 3 Workouts'):
+  const hasActivityDay=rows.slice(start,end).some(w=>w.activityOnly);
+  byId('recent-title').textContent=hasActivityDay?
+    (end===rows.length?(singleWorkout.matches?'Latest activity':'Recent training'):'Training · '+shortJournalDate(rows[start].date)+(end-start>1?' – '+shortJournalDate(rows[end-1].date):'')):
+    end===rows.length?(singleWorkout.matches?'Latest Workout':'Last 3 Workouts'):
     (end-start===1?'Workout #'+rows[start].number:'Workouts #'+rows[start].number+'–'+rows[end-1].number);
 }
 function stepWorkout(direction) {
