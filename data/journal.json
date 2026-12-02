@@ -3768,6 +3768,75 @@
         }
       ],
       "estimate_basis": "Supplied portion-adjusted rows total 385 kcal and 44 g protein. Weights and preparation details were not specified; percentages already reflected in these values."
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Mat supplied updated food summary image c076d8e2-fed3-45af-825d-6550c15a4792 on 2 December 2026 (Bangkok), then confirmed the chicken breast with rice and jellyfish, small shredded chicken salad, and liver were all dinner on 1 December. The Proten drink and beef breakfast were already recorded.",
+      "meal_type": "dinner",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-12-01-chicken-rice-jellyfish-c076d8e2-fed3-45af-825d-6550c15a4792",
+      "name": "Chicken breast, rice and jellyfish",
+      "kcal": 490,
+      "protein_g": 86,
+      "estimate_basis": "Supplied dinner row: 490 kcal and 86 g protein. Portion weights and ingredient breakdown were not specified."
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Mat supplied updated food summary image c076d8e2-fed3-45af-825d-6550c15a4792 on 2 December 2026 (Bangkok), then confirmed the chicken breast with rice and jellyfish, small shredded chicken salad, and liver were all dinner on 1 December. The Proten drink and beef breakfast were already recorded.",
+      "meal_type": "dinner",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-12-01-shredded-chicken-salad-c076d8e2-fed3-45af-825d-6550c15a4792",
+      "name": "Shredded chicken salad",
+      "portion": "Small serving",
+      "kcal": 90,
+      "protein_g": 16,
+      "estimate_basis": "Supplied small salad row: 90 kcal and 16 g protein."
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Mat supplied updated food summary image c076d8e2-fed3-45af-825d-6550c15a4792 on 2 December 2026 (Bangkok), then confirmed the chicken breast with rice and jellyfish, small shredded chicken salad, and liver were all dinner on 1 December. The Proten drink and beef breakfast were already recorded.",
+      "meal_type": "dinner",
+      "estimated": true,
+      "use_logged_kcal": true,
+      "id": "chat-2026-12-01-liver-c076d8e2-fed3-45af-825d-6550c15a4792",
+      "name": "Liver",
+      "portion": "100 g",
+      "kcal": 170,
+      "protein_g": 25,
+      "estimate_basis": "Supplied 100 g liver row: 170 kcal and 25 g protein. Animal type and preparation were not specified."
+    },
+    {
+      "id": "chat-2026-12-02-yogurt-blueberries-89becacf-fad2-4e14-89f5-fe0ba24a8b14",
+      "date": "2026-12-02",
+      "source": "Mat supplied food image 89becacf-fad2-4e14-89f5-fe0ba24a8b14 in the tracker chat on 2 December 2026 (Bangkok).",
+      "name": "Greek yogurt with blueberries",
+      "meal_type": "breakfast",
+      "portion": "160 g Greek yogurt with approximately 40 g blueberries.",
+      "kcal": 120,
+      "protein_g": 16,
+      "fiber_g": 1,
+      "estimated": true,
+      "use_logged_kcal": true,
+      "components": [
+        {
+          "name": "Greek yogurt",
+          "portion": "160 g",
+          "kcal": 100,
+          "protein_g": 16,
+          "fiber_g": 0
+        },
+        {
+          "name": "Blueberries",
+          "portion": "Approximately 40 g",
+          "kcal": 20,
+          "protein_g": 0,
+          "fiber_g": 1
+        }
+      ],
+      "estimate_basis": "Supplied rows total 120 kcal, 16 g protein and 1 g fiber. Yogurt brand was not specified.",
+      "meal_type_source": "Classified as breakfast from the morning-meal context and usual yogurt breakfast; category was not explicitly stated in this message."
     }
   ],
   "energy_profiles": [
@@ -4244,6 +4313,12 @@
       "source": "Mat reported in the tracker chat on 30 November 2026 (Bangkok): weight was same today. This refers to the latest recorded weigh-in of 113.0 kg on 25 November 2026. Mat confirmed in the tracker chat on 30 November 2026 (Bangkok): close today, after logging the Ally protein drink and whey isolate shake.",
       "weight_kg": 113.0,
       "weight_source": "Mat reported in the tracker chat on 30 November 2026 (Bangkok): weight was same today. This refers to the latest recorded weigh-in of 113.0 kg on 25 November 2026.",
+      "intake_complete": true
+    },
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "source": "Mat confirmed in the tracker chat on 2 December 2026 (Bangkok): close 1/12, after confirming all three added dishes were dinner on 1 December.",
       "intake_complete": true
     }
   ],
